@@ -1,19 +1,18 @@
 <div align="center">
 
-# 🛡️ PitShield Core System
+# PitShield Core System
 
 **Plataforma de gestión para talleres mecánicos, con historial digital del vehículo, facturación y garantías extendidas y microseguros integrados**
 
 [🇬🇧 English](README.md) · 🇪🇸 Español
 
-![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
+![Java](https://img.shields.io/badge/Java-21-FB8A6A?style=flat-square&labelColor=734D72&logo=openjdk&logoColor=FDDE70)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-8B74C4?style=flat-square&logo=springboot&logoColor=FDDE70)
+![React](https://img.shields.io/badge/React-FDDE70?style=flat-square&logo=react&logoColor=734D72)
+![TypeScript](https://img.shields.io/badge/TypeScript-8B5788?style=flat-square&logo=typescript&logoColor=FDDE70)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E8A1E3?style=flat-square&logo=postgresql&logoColor=734D72)
+![Docker](https://img.shields.io/badge/Docker-FB8A6A?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-734D72?style=flat-square&logo=githubactions&logoColor=FDDE70)
 </div>
 
 > [!NOTE]
